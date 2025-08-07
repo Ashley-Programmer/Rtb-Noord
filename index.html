@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rustenburg Noord Primary</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="site-wrapper">
+    <header>
+      <div class="container header-flex">
+        <img src="../Assests/logo.jpg" alt="Rustenburg Noord Primary Logo" class="logo" />
+        <h1>Rustenburg Noord Primary</h1>
+        <form class="search-form" action="#" method="get">
+          <input type="text" name="q" placeholder="Search..." />
+          <button type="submit">🔍</button>
+        </form>
+        <div class="hamburger" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./academics.html">Academics</a></li>
+          <li><a href="./admissions.html">Admissions</a></li>
+          <li><a href="./whysponsor.html">Why Sponsor us?</a></li>
+          <li><a href="./contactus.html">Contact Us</a></li>
+          
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h2>Welcome to Rustenburg Noord Primary</h2>
+        <p>Empowering young minds through quality education and strong values.</p>
+        <a href="../Source/contactus.html" class="cta-button">Contact Us</a>
+      </div>
+    </section>
+
+    <section class="quick-links">
+      <div class="container">
+        <h3>Quick Links</h3>
+        <div class="links">
+          <a href="../Source/admissions.html">Admissions</a>
+          <a href="#">Latest News</a>
+          <a href="#">School Calendar</a>
+          <a href="#">Uniform Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="announcements">
+      <div class="container">
+        <h3>Latest Announcements</h3>
+        <ul>
+          <li>🏫 School reopens on 15 July for Term 3.</li>
+          <li>🎽 Sports Day scheduled for 21 June.</li>
+          <li>📄 Download the new stationery list for Grade 4.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="mission-vision">
+      <div class="container">
+        <h3>Our Mission</h3>
+        <p class="mission-text">
+          To provide a nurturing and inclusive learning environment that empowers every learner to reach their full potential through academic excellence, values, and creativity.
+        </p>
+        <h3>Our Vision</h3>
+        <p class="vision-text">
+          To be a leading primary school in the region known for producing well-rounded, responsible, and future-ready learners.
+        </p>
+      </div>
+    </section>
+
+    <section class="student-life-background">
+      <section class="student-life">
+        <div class="container">
+          <h3>Life at Rustenburg Noord</h3>
+          <div class="student-columns">
+            <div class="column">
+              <img src="../Assests/1750331229741.jpg" alt="Group of smiling students" loading="lazy" />
+              <div class="overlay-text">Excellence at it's peak</div>
+            </div>
+            <div class="column">
+              <img src="../Assests/princ lv.jpg" alt="Principal with students in classroom" loading="lazy" />
+              <div class="overlay-text">Active, inclusive, and engaging classrooms</div>
+            </div>
+            <div class="column">
+              <img src="../Assests/sports kids.jpg" alt="Students in school sports event" loading="lazy" />
+              <div class="overlay-text">Exciting extracurricular and cultural activities</div>
+            </div>
+            <div class="column">
+              <img src="../Assests/1750331238153.jpg" alt="Brilliance and excellence during Sports Day" loading="lazy" />
+              <div class="overlay-text">Team spirit and fitness through school sports</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </div>
+
+  <section class="sponsor">
+  <div class="container">
+    <h3>Sponsored by FastPrint</h3>
+    <img src="../Assests/fast print.png" alt="FastPrint Logo" />
+    <p style="max-width: 700px; margin: 15px auto; font-size: 1.1rem; color: #333;">
+      FastPrint is an amazing printing partner that supports our school with high-quality prints, banners, and educational materials. We truly appreciate their commitment to excellence and community support!
+    </p>
+  </div>
+</section>
+
+
+  <footer>
+    <div class="footer-content">
+      <div class="school-info">
+        <p>&copy; 2025 Rustenburg Noord Primary</p>
+        <p>Responsibility • Caring • Trustworthiness • Fairness • Respect • Citizenship</p>
+        <p>
+          <a href="../Source/terms.html" style="color: #fff; text-decoration: underline;">
+            Terms and Conditions
+          </a>
+        </p>
+      </div>
+      <div class="social-media">
+        <a href="https://www.facebook.com/yourpage" target="_blank" aria-label="Facebook">
+          <i class="fab fa-facebook-square"></i> <span>Follow us on Facebook</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("nav-menu");
+
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
